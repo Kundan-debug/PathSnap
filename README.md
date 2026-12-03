@@ -90,7 +90,7 @@ Double-click `run_both_on_this_machine.bat`. It launches Laptop 1 (FastAPI) and 
 | evaluator_test    | 00000059  | 1,031 pings | 93.40%       | 93.30%          | Verified       |
 | student_test      | 00000056  | 3,958 pings | 93.56%       | 98.42%          | Verified       |
 | student_test      | 00000040  | 2,995 pings | 91.55%       | 95.80%          | Verified       |
-| student_test      | 00000007  | 1,354 pings | 88.26%       | 100.00% 🛣️     | Perfect Cont.  |
+| student_test      | 00000007  | 1,354 pings | 88.26%       | 100.00% 🛣️      | Perfect Cont.  |
 +-------------------+-----------+-------------+--------------+-----------------+----------------+
 ```
 
