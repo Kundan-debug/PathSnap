@@ -12,7 +12,7 @@ PathSnap operates across a **Two-Laptop Distributed Deployment**:
 +-------------------------------------------------------------+
 |                          LAPTOP 1                           |
 |  - FastAPI Backend Service (Uvicorn @ 0.0.0.0:8000)         |
-|  - Dynamic Wi-Fi IP Auto-Detection via PowerShell          |
+|  - Dynamic Wi-Fi IP Auto-Detection via PowerShell           |
 |  - Active Model: RandomForest_tuned.pkl (99.57% Peak Acc)   |
 |  - Vectorized Log-Space HMM Viterbi Decoder (< 1.5s latency)|
 |  - Strict Server-Side Ground-Truth Reference Evaluation     |
