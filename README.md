@@ -125,8 +125,7 @@ PathSnap/
 ├── reports/
 │   ├── figures/                    # High-resolution evaluation charts, maps, and UI views
 │   ├── TECHNICAL_REPORT.md         # Full Markdown Technical Report
-│   ├── PathSnap_Technical_Report.pdf # Official 4-Page Consolidated Technical Report PDF
-│   └── VIVA_PREPARATION_GUIDE.md   # Comprehensive viva & presentation defense guide
+│   └── PathSnap_Technical_Report.pdf # Official 4-Page Consolidated Technical Report PDF
 ├── scripts/
 │   ├── generate_pdf_report.py      # Automated PDF report builder
 │   ├── build_web_ui.py             # Embedded web UI compiler
@@ -144,4 +143,3 @@ PathSnap/
 
 - **Consolidated PDF Report:** [`reports/PathSnap_Technical_Report.pdf`](reports/PathSnap_Technical_Report.pdf)
 - **Detailed Markdown Report:** [`reports/TECHNICAL_REPORT.md`](reports/TECHNICAL_REPORT.md)
-- **Viva Preparation & Defense Guide:** [`reports/VIVA_PREPARATION_GUIDE.md`](reports/VIVA_PREPARATION_GUIDE.md)
